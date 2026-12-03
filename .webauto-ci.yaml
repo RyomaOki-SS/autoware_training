@@ -109,9 +109,9 @@ simulations:
       type: container
       artifact: main
     runtime:
-     type: gpu2/amd64/medium
+     　type: gpu2/amd64/medium
     parameters:
-     centerpoint_model_path: "/opt/autoware/mlmodels/centerpoint_tiny2_oki"
+    　　centerpoint_model_path: "/opt/autoware/mlmodels/centerpoint_tiny2_oki"
 
 release:
   components:
